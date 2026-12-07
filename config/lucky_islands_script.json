@@ -1,0 +1,7 @@
+{
+  "package": "lucky-islands-script",
+  "target": "Lucky Islands",
+  "version": "v2.7.1",
+  "arch": "x86_64",
+  "salt": "4e4d63"
+}
